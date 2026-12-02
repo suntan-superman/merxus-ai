@@ -1,21 +1,37 @@
 (function () {
   var form = document.getElementById('missed-call-calc');
   if (!form) return;
-  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
-  var num = function (id) {
-    var v = parseFloat(document.getElementById(id).value);
-    return isFinite(v) && v > 0 ? v : 0;
-  };
+
+  var percentIds = ['calc-qualified', 'calc-convert'];
+  var inputIds = ['calc-missed', 'calc-qualified', 'calc-convert', 'calc-value'];
+  var inputs = inputIds.map(function (id) { return document.getElementById(id); });
+  var error = document.getElementById('calc-error');
+  var money = new Intl.NumberFormat('en-US', {
+    style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 2,
+  });
+
   function update() {
-    var revenue = num('calc-missed') * (num('calc-qualified') / 100) * (num('calc-convert') / 100) * num('calc-value');
-    var contribution = revenue * (num('calc-margin') / 100);
-    var cost = num('calc-cost');
-    document.getElementById('calc-revenue').textContent = money.format(revenue);
-    document.getElementById('calc-contribution').textContent = money.format(contribution);
-    var row = document.getElementById('calc-net-row');
-    row.hidden = cost === 0;
-    if (cost > 0) document.getElementById('calc-net').textContent = money.format(contribution - cost);
+    var valid = true;
+    inputs.forEach(function (input) {
+      var value = input.valueAsNumber;
+      var isValid = Number.isFinite(value) && value >= 0;
+      if (percentIds.includes(input.id)) isValid = isValid && value <= 100;
+      input.setCustomValidity(isValid ? '' : 'Enter a non-negative number. Percentages must be from 0 to 100.');
+      valid = valid && isValid;
+    });
+
+    error.hidden = valid;
+    if (!valid) return;
+
+    var calls = document.getElementById('calc-missed').valueAsNumber;
+    var qualified = document.getElementById('calc-qualified').valueAsNumber / 100;
+    var converted = document.getElementById('calc-convert').valueAsNumber / 100;
+    var customerRevenue = document.getElementById('calc-value').valueAsNumber;
+    var monthly = calls * qualified * converted * customerRevenue;
+    document.getElementById('calc-revenue').textContent = money.format(monthly);
+    document.getElementById('calc-annual').textContent = money.format(monthly * 12);
   }
+
   form.addEventListener('input', update);
   update();
 })();
