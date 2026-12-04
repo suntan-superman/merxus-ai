@@ -44,6 +44,7 @@
   let gaSent = false;
   let metaSent = false;
   const demoEvents = new Set();
+  let calculatorEventSent = false;
 
   function startTracking() {
     if (referrerIsSafe && allowed.analytics && !gaSent && /^G-[A-Z0-9]+$/.test(config.ga4Id || '')) {
@@ -104,6 +105,12 @@
 
   window.MerxusMarketingAttribution = { parameters, refreshLinks: null };
   window.MerxusMarketingTrack = {
+    calculatorEngaged() {
+      if (!allowed.analytics || !gaSent || calculatorEventSent) return false;
+      calculatorEventSent = true;
+      gtag('event', 'missed_call_calculator_engaged', { page_path: location.pathname });
+      return true;
+    },
     demoPlayed(demoId, tenantType) {
       const id = String(demoId || '');
       if (!allowed.advertising || !metaSent || !/^(office|real-estate)$/.test(id) || demoEvents.has(id)) return false;
@@ -117,6 +124,7 @@
     },
   };
   document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('missed-call-calc')?.addEventListener('input', () => window.MerxusMarketingTrack.calculatorEngaged());
     const panel = document.getElementById('privacy-choices');
     if (!panel) return;
     if (!consent) panel.removeAttribute('hidden');
