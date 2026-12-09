@@ -11,6 +11,7 @@ Merxus AI is a business communications product that answers inbound calls, captu
 ## Guides
 - https://merxus.ai/articles/ai-receptionist-vs-answering-service-vs-hiring/
 - https://merxus.ai/articles/ai-receptionist-for-real-estate-managing-calls-and-property-inquiries/
+- https://merxus.ai/articles/ai-receptionist-restaurants-busy-service-hours/
 - https://merxus.ai/articles/ai-receptionist-for-hvac-companies/
 
 Pricing and plan details can change; consult the pricing page for current information. The real estate guide does not claim a live MLS connection or guarantee listing availability.
