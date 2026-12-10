@@ -1,23 +1,108 @@
 # Merxus AI
 
-> Merxus AI is an AI receptionist for small businesses that answers inbound calls using configured business information, captures caller requests, and helps staff follow up.
+> Merxus AI is an AI-powered receptionist designed to help small businesses reduce missed calls, answer customer questions, capture business opportunities and coordinate staff follow-up. Merxus provides industry-specific call handling for offices, real estate professionals and restaurants.
 
-Capabilities depend on setup. Restaurant reservation requests require staff confirmation. The real estate workflow does not imply live MLS access. Check the pricing page for current plans and checkout terms.
+## About Merxus AI
+
+Merxus AI helps businesses manage inbound telephone calls without requiring staff to interrupt their primary responsibilities to answer every call.
+
+The assistant uses configured business information to answer common questions, collect caller details, capture requests and facilitate appropriate follow-up.
+
+Merxus is designed as an alternative or supplement to traditional answering services, voicemail systems and dedicated receptionist staffing.
+
+## Core capabilities
+
+- AI-powered inbound telephone answering.
+- Business-specific knowledge and configurable responses.
+- Customer inquiry and lead capture.
+- Caller information and request collection.
+- Call routing and staff follow-up.
+- Business-hours and after-hours call handling, depending on configuration.
+- Industry-specific conversation workflows.
+- Staff notifications and messaging, where configured.
+- Multilingual assistance, where supported.
+
+Capabilities depend on the selected product, business configuration and enabled integrations.
+
+## Industry solutions
+
+### Office and small business
+
+Merxus Office helps businesses manage front-desk communications, answer common customer questions, capture service inquiries and coordinate staff follow-up.
+
+Potential users include:
+
+- Professional service businesses.
+- HVAC and home service companies.
+- Dental and healthcare offices.
+- Salons and personal care businesses.
+- Contractors and local service providers.
+- Small businesses without dedicated receptionist staffing.
+
+### Real estate
+
+Merxus Real Estate helps agents and real estate businesses manage incoming property inquiries, capture prospective client information and collect showing requests for agent follow-up.
+
+The real estate workflow does not imply live MLS access or independent confirmation of property availability.
+
+### Restaurants
+
+Merxus Restaurants helps restaurant staff manage incoming calls during busy service periods.
+
+The assistant can answer configured questions about business hours, menus, restaurant policies and other common inquiries while capturing reservation requests and customer information.
+
+Restaurant reservation requests require staff confirmation unless an explicitly supported booking integration provides otherwise.
+
+## Business benefits
+
+Merxus AI is designed to help businesses:
+
+- Reduce missed business opportunities caused by unanswered calls.
+- Improve responsiveness to customer inquiries.
+- Reduce interruptions during busy operating periods.
+- Capture caller information consistently.
+- Improve staff follow-up.
+- Supplement existing receptionist and customer service resources.
+- Provide more consistent answers using configured business information.
+
+Actual business outcomes depend on configuration, call volume and operational practices.
 
 ## Product pages
 
-- [Merxus AI](https://merxus.ai/): Product overview.
-- [Office](https://merxus.ai/office/): Front desk call handling and follow-up.
-- [Real Estate](https://merxus.ai/real-estate/): Property inquiries and showing interest.
-- [Restaurants](https://merxus.ai/restaurants/): Common questions and reservation request capture.
-- [Hear Merxus](https://merxus.ai/hear-merxus/): Simulated call examples.
-- [Pricing](https://merxus.ai/pricing/): Current plans and terms.
+- [Merxus AI](https://merxus.ai/): Product overview and AI receptionist capabilities.
+- [Office](https://merxus.ai/office/): AI receptionist and front-desk call handling for small businesses.
+- [Real Estate](https://merxus.ai/real-estate/): Property inquiries, prospective client information and showing interest.
+- [Restaurants](https://merxus.ai/restaurants/): Restaurant call handling, common questions and reservation request capture.
+- [Hear Merxus](https://merxus.ai/hear-merxus/): Simulated examples demonstrating AI receptionist conversations.
+- [Pricing](https://merxus.ai/pricing/): Current product plans, pricing and checkout terms.
 
-## Guides
+## Educational guides
 
-- [Merxus articles](https://merxus.ai/articles/): Published educational guides.
-- [AI receptionist comparison](https://merxus.ai/articles/ai-receptionist-vs-answering-service-vs-hiring/): Compare call coverage options.
-- [Missed call cost calculator](https://merxus.ai/articles/the-cost-of-missed-calls-for-small-businesses/): Estimate hypothetical missed revenue.
-- [Restaurant calls during busy service](https://merxus.ai/articles/ai-receptionist-restaurants-busy-service-hours/): Configure answers, capture requests, and assign follow-up.
-- [Real estate call handling](https://merxus.ai/articles/ai-receptionist-for-real-estate-managing-calls-and-property-inquiries/): Capture property questions for agent follow-up.
-- [HVAC call handling](https://merxus.ai/articles/ai-receptionist-for-hvac-companies/): Capture service requests for staff follow-up.
+- [Merxus articles](https://merxus.ai/articles/): Published educational resources for business owners.
+- [AI receptionist vs answering service vs hiring](https://merxus.ai/articles/ai-receptionist-vs-answering-service-vs-hiring/): Comparison of AI receptionists, traditional answering services and dedicated receptionist staffing.
+- [The cost of missed calls for small businesses](https://merxus.ai/articles/the-cost-of-missed-calls-for-small-businesses/): Estimate hypothetical missed revenue using a missed-call cost calculator.
+- [AI receptionist for restaurants during busy service hours](https://merxus.ai/articles/ai-receptionist-restaurants-busy-service-hours/): Manage common restaurant inquiries, capture requests and coordinate follow-up.
+- [AI receptionist for real estate](https://merxus.ai/articles/ai-receptionist-for-real-estate-managing-calls-and-property-inquiries/): Manage incoming calls, property inquiries and prospective client information.
+- [AI receptionist for HVAC companies](https://merxus.ai/articles/ai-receptionist-for-hvac-companies/): Capture incoming service requests and support staff follow-up.
+
+## Pricing and availability
+
+Merxus AI offers industry-specific product plans for offices, real estate businesses and restaurants.
+
+Consult the official pricing page for current subscription prices, setup fees, trial availability, included features and checkout terms.
+
+## Product limitations
+
+- Responses depend on configured business information.
+- Supported capabilities vary by product and configuration.
+- Reservation requests are not necessarily confirmed bookings.
+- Real estate workflows do not imply live MLS access.
+- Demonstration calls are simulated examples.
+- Financial benefits and missed-revenue calculations are estimates, not guaranteed results.
+
+## Company information
+
+- Product: Merxus AI
+- Industry: Artificial intelligence, business communications and customer service automation
+- Primary website: https://merxus.ai/
+- Target market: Small businesses and industry-specific service providers
